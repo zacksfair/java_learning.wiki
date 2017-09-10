@@ -1,4 +1,4 @@
-Welcome to the java_learning wiki!
-9-10日学习更新
-1.IntelliJ IDEA 完成配置
+Welcome to the java_learning wiki!<br/>
+9-10日学习更新<br/>
+1.IntelliJ IDEA 完成配置<br/>
 2.sourcetree 账号注册后收不到验证码
